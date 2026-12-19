@@ -1,0 +1,12 @@
+{
+  "name": "millproof-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public website and in-browser demo for Millproof",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node serve.mjs 4338"
+  },
+  "engines": { "node": ">=18" }
+}
