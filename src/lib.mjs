@@ -91,7 +91,7 @@ export function footer(c) {
       <div class="footer-brand">
         <a class="brand" href="/" aria-label="${esc(c.name)} home">${logoMark()}${wordmark}</a>
         <p>Know your material before it hits the floor. ${esc(c.name)} checks steel mill certificates, heat numbers and site weigh tests before reinforcing bar is used, starting with construction in ${esc(c.firstMarket)}.</p>
-        ${c.founders.length ? `<p>Founded in ${c.foundedYear} by ${founderLine(c)}.</p>` : ''}
+        ${c.founders.length ? (c.founders.some((f) => /founder/i.test(f.title)) ? `<p>Founded in ${c.foundedYear} by ${founderLine(c)}.</p>` : `<p>Led by ${founderLine(c)}.</p>`) : ''}
         <p><a href="mailto:${esc(c.email)}">${esc(c.email)}</a></p>
         ${c.address ? `<p>${esc(c.address)}</p>` : ''}
         ${c.companyLinkedin ? `<p><a href="${esc(c.companyLinkedin)}" rel="noopener">LinkedIn</a></p>` : ''}
@@ -121,7 +121,7 @@ export function layout(c, p) {
     url: site + '/', logo: site + '/assets/img/logo-mark.svg', email: c.email, foundingDate: String(c.foundedYear),
     slogan: 'Know your material before it hits the floor.',
     description: 'Millproof is building software that checks steel before it is used: it reads supplier mill test certificates, compares chemistry, strength and heat numbers with the purchase order and the project specification, records site weigh checks of reinforcing bar against its nominal weight per metre, and keeps a searchable record of every delivery and decision. It is starting with construction steel in Nigeria.',
-    ...(c.founders.length ? { founder: c.founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })) } : {}),
+    ...(c.founders.length ? { [c.founders.some((f) => /founder/i.test(f.title)) ? 'founder' : 'employee']: c.founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.title, ...(f.linkedin ? { sameAs: [f.linkedin] } : {}) })) } : {}),
     ...(c.address ? { address: c.address } : {}),
     ...(c.companyLinkedin ? { sameAs: [c.companyLinkedin] } : {}),
     contactPoint: [{ '@type': 'ContactPoint', contactType: 'sales', email: c.email }]

@@ -8,7 +8,7 @@ All in `src/config.json`; the site leaves anything blank off rather than inventi
 
 | Field | Status |
 |---|---|
-| **Founders** | None yet. The team sections show only the company email. |
+| **Team** | Isa Ahmad, CEO (19 Dec 2026). Not listed as a founder: the footer says "Led by", and the structured data lists Isa Ahmad as an employee, not a founder. Add a photo, LinkedIn link or bio in `config.json` if wanted. |
 | Legal name, registration country | Blank. Terms has no governing-law clause until the country is set. |
 | Address | Blank. |
 | Company LinkedIn | Blank. The concept says `linkedin.com/company/millproof` could not be verified. |
