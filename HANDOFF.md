@@ -12,13 +12,13 @@ All in `src/config.json`; the site leaves anything blank off rather than inventi
 | Legal name, registration country | Blank. Terms has no governing-law clause until the country is set. |
 | Address | Blank. |
 | Company LinkedIn | Blank. The concept says `linkedin.com/company/millproof` could not be verified. |
-| Form endpoint | Blank, so the contact form opens a pre-filled email to `hello@millproof.site`. `infra/contact-form/` has an optional Lambda + SES handler. |
+| Form endpoint | Blank, so the contact form opens a pre-filled email to `isa@millproof.site`. `infra/contact-form/` has an optional Lambda + SES handler. |
 
 ## Name and domain
 
 | Item | Status |
 |---|---|
-| **Domain** | `millproof.site` is **registered in your Spaceship account** (registered 17 Dec 2026, auto-renew on). The site uses `millproof.site` and `hello@millproof.site`. No DNS or email has been set up. |
+| **Domain** | `millproof.site` is **registered in your Spaceship account** (registered 17 Dec 2026, auto-renew on). The site uses `millproof.site` and `isa@millproof.site`. No DNS or email has been set up. |
 | Name conflict | The concept found no company called Millproof; the closest is Bradken's MillSafe, a mining product. Not re-checked here. Run a CAC name search before registering the company. |
 | **Overlap with Specbound** | The concept itself flags that Millproof overlaps with Specbound, which also checks mill test certificates. To keep them apart, this site leads with what Specbound does not: **site weigh checks of reinforcing bar, heat-number matching on delivery, and steel dealers as customers**. Decide whether both should exist. |
 
